@@ -1,0 +1,60 @@
+{
+    "user": {
+        "name": "Dr. Oriza Kamboj",
+        "designation": "Assistant Professor of Physics",
+        "institution": "Lovely Professional University",
+        "department": "Department of Physics",
+        "email": "oriza.kamboj@lpu.co.in"
+    },
+    "schedule": {
+        "Monday":    {"focus": "teaching",       "classes": ["PHY264 10:00-11:00", "PHY264 14:00-15:00"]},
+        "Tuesday":   {"focus": "research",       "classes": []},
+        "Wednesday": {"focus": "teaching",       "classes": ["PHY264 10:00-11:00"]},
+        "Thursday":  {"focus": "research",       "classes": []},
+        "Friday":    {"focus": "mixed",          "classes": ["PHY264 11:00-12:00"]},
+        "Saturday":  {"focus": "phd_supervision","classes": []},
+        "Sunday":    {"focus": "content",        "classes": []}
+    },
+    "research": {
+        "domain": "Plasma Physics",
+        "active_topics": [
+            "SBS suppression in p-B11 fusion plasmas",
+            "Bloch-EPW SRS analysis",
+            "AiG beam self-focusing with ML surrogates",
+            "SRS + Bessel beam electron acceleration"
+        ],
+        "target_journals": [
+            "Physics of Plasmas",
+            "Physical Review E",
+            "Chinese Journal of Physics",
+            "Journal of Plasma Physics"
+        ],
+        "collaborator": "Prof. Niti Kant, University of Allahabad"
+    },
+    "teaching": {
+        "course_code": "PHY264",
+        "course_name": "Elements of Modern Physics",
+        "textbook": "Krane - Modern Physics",
+        "session": "2025-26"
+    },
+    "phd_scholars": [
+        {"name": "Scholar 1", "topic": "Laser self-focusing in plasma", "year": 2},
+        {"name": "Scholar 2", "topic": "THz generation in rippled plasma", "year": 2},
+        {"name": "Scholar 3", "topic": "FEL gain optimization", "year": 1},
+        {"name": "Scholar 4", "topic": "SRS in magnetized plasma", "year": 1}
+    ],
+    "youtube": {
+        "channel_name": "Cosmic Whispers",
+        "language": "Hindi",
+        "niche": "Physics and space science explainers",
+        "video_tool": "Kling AI",
+        "target_frequency": "2 videos per week"
+    },
+    "ai_tools": {
+        "coding": "Claude Code (Anthropic)",
+        "ide": "Anaconda / Spyder",
+        "writing": "Claude + Overleaf",
+        "images": "gpt-image-1.5 (OpenAI)",
+        "video": "Kling AI"
+    }
+}
